@@ -2,7 +2,7 @@
 
 [![workflow status](https://github.com/neonlabsorg/trezoaneon-faucet-ui/actions/workflows/update_qa_stand.yml/badge.svg?branch=main)](https://github.com/neonlabsorg/trezoaneon-faucet-ui/actions)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app) and [Tailwind CSS](https://tailwindcss.com).
+This trezoa was bootstrapped with [Create React App](https://github.com/facebook/create-react-app) and [Tailwind CSS](https://tailwindcss.com).
 
 To develop an application, you will need an editor with support:
 

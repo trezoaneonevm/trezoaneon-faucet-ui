@@ -1873,9 +1873,9 @@
     schema-utils "^2.6.5"
     source-map "^0.7.3"
 
-"@project-serum/trz-wallet-adapter@^0.2.5":
+"@trezoa-serum/trz-wallet-adapter@^0.2.5":
   version "0.2.6"
-  resolved "https://registry.yarnpkg.com/@project-serum/trz-wallet-adapter/-/trz-wallet-adapter-0.2.6.tgz#b4cd25a566294354427c97c26d716112b91a0107"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/trz-wallet-adapter/-/trz-wallet-adapter-0.2.6.tgz#b4cd25a566294354427c97c26d716112b91a0107"
   integrity sha512-cpIb13aWPW8y4KzkZAPDgw+Kb+DXjCC6rZoH74MGm3I/6e/zKyGnfAuW5olb2zxonFqsYgnv7ev8MQnvSgJ3/g==
   dependencies:
     bs58 "^4.0.1"
@@ -2051,7 +2051,7 @@
   resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-sollet/-/wallet-adapter-sollet-0.8.0.tgz#d2e24a6b1430c40b974b239b8b7442886d57f5fe"
   integrity sha512-9Bxj2IFT9XPh7Nl9IQaTyNwS3uoowQahqE43Ei2DbFJCrlN8qC6wSnJwHGAUPMKnL85Gg0IEZmtZfmuVmyTGQg==
   dependencies:
-    "@project-serum/trz-wallet-adapter" "^0.2.5"
+    "@trezoa-serum/trz-wallet-adapter" "^0.2.5"
 
 "@trezoa/wallet-adapter-solong@^0.7.0":
   version "0.7.0"
