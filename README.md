@@ -1,6 +1,6 @@
-# Neon Faucet
+# Trezoaneon Faucet
 
-[![workflow status](https://github.com/neonlabsorg/neon-faucet-ui/actions/workflows/update_qa_stand.yml/badge.svg?branch=main)](https://github.com/neonlabsorg/neon-faucet-ui/actions)
+[![workflow status](https://github.com/neonlabsorg/trezoaneon-faucet-ui/actions/workflows/update_qa_stand.yml/badge.svg?branch=main)](https://github.com/neonlabsorg/trezoaneon-faucet-ui/actions)
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app) and [Tailwind CSS](https://tailwindcss.com).
 

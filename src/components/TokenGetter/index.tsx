@@ -52,7 +52,7 @@ export default function TokenGetter() {
               </div>
               <div className='flex flex-col'>
                 <div className='text-xl font-bold mb-1'>
-                  Your wallet not connected to NEON Devnet
+                  Your wallet not connected to TREZOANEON Devnet
                 </div>
                 <div>
                   Please select the appropriate Ethereum network and try connecting the wallet again
@@ -89,7 +89,7 @@ export default function TokenGetter() {
       return (
         <div className='flex flex-col px-6 items-start'>
           <div
-            className='text-2xl font-bold max-w-xl mb-12'>{`Neon's Faucet service will help you get NEON test tokens or other ERC-20 test tokens to be used for testing applications on devnet.`}</div>
+            className='text-2xl font-bold max-w-xl mb-12'>{`Trezoaneon's Faucet service will help you get TREZOANEON test tokens or other ERC-20 test tokens to be used for testing applications on devnet.`}</div>
           <div className='flex flex-wrap items-center'>
             <div className='flex flex-col mr-16 mb-4 sm:mb-0'>
               <div className='text-xl font-bold'>{`Let's get started:`}</div>

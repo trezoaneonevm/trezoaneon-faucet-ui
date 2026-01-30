@@ -26,10 +26,10 @@ export default function Form(props: any) {
 
   const postAirdrop = () => {
     const url =
-      token.symbol === 'NEON' ? `${FAUCET_URL}/request_neon` : `${FAUCET_URL}/request_erc20`
+      token.symbol === 'TREZOANEON' ? `${FAUCET_URL}/request_neon` : `${FAUCET_URL}/request_erc20`
 
     const data =
-      token.symbol === 'NEON'
+      token.symbol === 'TREZOANEON'
         ? {
           amount,
           wallet: account
@@ -100,7 +100,7 @@ export default function Form(props: any) {
             amount === 0 ||
             blocked === true ||
             airdropPending === true ||
-            (token.symbol !== 'NEON' && !token.address)
+            (token.symbol !== 'TREZOANEON' && !token.address)
           }
           onClick={() => postAirdrop()}
         >

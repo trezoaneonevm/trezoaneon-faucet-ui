@@ -2,7 +2,7 @@ import { useWeb3React } from '@web3-react/core'
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { useNetworkType } from '../hooks'
 import ERC20_ABI from '../hooks/abi/erc20.json'
-import { NEON_TOKEN_MINT, NEON_TOKEN_MINT_DECIMALS } from 'neon-portal/src/constants'
+import { NEON_TOKEN_MINT, NEON_TOKEN_MINT_DECIMALS } from 'trezoaneon-portal/src/constants'
 import { CHAIN_IDS } from '../connectors'
 import { usePrevious } from '../utils'
 import { useHttp } from '../utils/useHttp'
@@ -25,8 +25,8 @@ const NEON_TOKEN_MODEL = {
   address_spl: NEON_TOKEN_MINT,
   address: '',
   decimals: NEON_TOKEN_MINT_DECIMALS,
-  name: 'Neon',
-  symbol: 'NEON',
+  name: 'Trezoaneon',
+  symbol: 'TREZOANEON',
   logoURI: 'https://raw.githubusercontent.com/neonlabsorg/token-list/main/neon_token_md.png'
 }
 
@@ -97,7 +97,7 @@ export function TokensProvider({ children = undefined }) {
     get(TOKEN_LIST).then(({ data }) => {
       mergeTokenList(data.tokens, availableTokens)
     }).catch((err) => {
-      setError(`Failed to fetch neon transfer token list: ${err.message}`)
+      setError(`Failed to fetch trezoaneon transfer token list: ${err.message}`)
     }).finally(() => setPending(false))
   }
 

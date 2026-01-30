@@ -19,8 +19,8 @@ export const Header = () => {
     </div>
     {!isMobile() && (
       <div className='flex items-center text-white'>
-        <a href='https://neon-labs.org' className='hover:text-green' rel='noopener noreferrer' target='_blank'>
-          Neon Website
+        <a href='https://trezoaneon-labs.org' className='hover:text-green' rel='noopener noreferrer' target='_blank'>
+          Trezoaneon Website
         </a>
         <a href='https://neonpass.live'
            rel='noopener noreferrer'
@@ -29,7 +29,7 @@ export const Header = () => {
         >
           NeonPass
         </a>
-        <a href='https://docs.neon-labs.org/docs/developing/utilities/faucet'
+        <a href='https://docs.trezoaneon-labs.org/docs/developing/utilities/faucet'
            rel='noopener noreferrer'
            target='_blank'
            className='ml-6 text-white hover:text-green'
